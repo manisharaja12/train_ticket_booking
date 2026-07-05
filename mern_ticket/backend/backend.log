@@ -1,0 +1,4 @@
+Server running on port 8000
+Environment: development
+MongoDB Connected: localhost
+Database Name: ticketapp
